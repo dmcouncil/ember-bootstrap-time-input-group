@@ -20,7 +20,7 @@ This Ember CLI addon provides a component with a time input for forms. It differ
 
 * Ember.js v4.8 or above
 * Ember CLI v4.8 or above
-* Node.js v18 or above
+* Node.js v20.19 or above
 
 
 ## Installation
