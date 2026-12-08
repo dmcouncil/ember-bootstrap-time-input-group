@@ -1,18 +1,17 @@
-import { computed } from '@ember/object';
+import { action, computed } from '@ember/object';
 import Component from '@ember/component';
 
 export default Component.extend({
   classNames: ['time-input-group', 'form-inline'],
   attributeBindings: ['baseElementId:id'],
 
-  actions: {
-    hourInputChanged(target) {
-      this.set('hour', parseInt(target.value));
-    },
-    minuteInputChanged(target) {
-      this.set('minute', parseInt(target.value));
-    }
-  },
+  hourInputChanged: action(function(event) {
+    this.set('hour', parseInt(event.target.value));
+  }),
+
+  minuteInputChanged: action(function(event) {
+    this.set('minute', parseInt(event.target.value));
+  }),
 
   hourElementId: computed('baseElementId', function() {
     return this.baseElementId + '-hour';

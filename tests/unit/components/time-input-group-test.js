@@ -17,7 +17,7 @@ module('Unit | Component | time-input-group', function (hooks) {
 
   test('#hour (get when null) fails gracefully', function(assert) {
     this.component.set('value', null);
-    assert.ok(!!this.component.get('hour'), 'the return value is not null');
+    assert.strictEqual(typeof this.component.get('hour'), 'number', 'it falls back to the current hour');
   });
 
   test('#hour (set)', function(assert) {
@@ -38,7 +38,7 @@ module('Unit | Component | time-input-group', function (hooks) {
 
   test('#minute (get when null) fails gracefully', function(assert) {
     this.component.set('value', null);
-    assert.ok(!!this.component.get('minute'), 'the return value is not null');
+    assert.strictEqual(typeof this.component.get('minute'), 'number', 'it falls back to the current minute');
   });
 
   test('#hoursSelectionContent', function(assert) {

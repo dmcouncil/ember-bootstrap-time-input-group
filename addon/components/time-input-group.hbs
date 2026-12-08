@@ -1,4 +1,4 @@
-<select id={{this.hourElementId}} class="form-control time-input-group-hour" onchange={{action 'hourInputChanged' value='target'}}>
+<select id={{this.hourElementId}} class="form-control time-input-group-hour" {{on 'change' this.hourInputChanged}}>
   {{#each this.hoursSelectionContent as |period|}}
     <optgroup label={{period.label}}>
       {{#each period.content as |content|}}
@@ -9,7 +9,7 @@
     </optgroup>
   {{/each}}
 </select>
-<select id={{this.minuteElementId}} class="form-control time-input-group-minute" onchange={{action 'minuteInputChanged' value='target'}}>
+<select id={{this.minuteElementId}} class="form-control time-input-group-minute" {{on 'change' this.minuteInputChanged}}>
   {{#each this.minutesSelectionContent as |content|}}
     <option value="{{content.value}}" selected={{eq content.value this.minute}}>
       {{content.label}}
