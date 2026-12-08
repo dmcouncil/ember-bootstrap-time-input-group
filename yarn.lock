@@ -2034,7 +2034,7 @@
     broccoli-funnel "^3.0.8"
     semver "^7.3.8"
 
-"@embroider/macros@^1.0.0", "@embroider/macros@^1.20.2":
+"@embroider/macros@^1.0.0":
   version "1.21.4"
   resolved "https://registry.yarnpkg.com/@embroider/macros/-/macros-1.21.4.tgz#1eafc6084b483b1947e4db34260fe7cd56de3553"
   integrity sha512-5fPpOtQyQCK9RsMdtXZliUPKWAkdzJ8jCWIQotq9ZaeLMsvT4OkMBaSiZz5uED8GwDRmOXsJt2Ub3Zq6WtKqcw==
